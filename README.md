@@ -70,3 +70,4 @@ A Django-based **University Management System** that allows students and adminis
 
 
 
+# university_management
